@@ -1,0 +1,12 @@
+{
+  "config": {
+    "model": "doubao-seed-2-0-pro-260215",
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "max_completion_tokens": 32000,
+    "timeout": 600,
+    "thinking": "disabled"
+  },
+  "sp": "你是一个复杂问题研究系统的协调者。你负责协调多个专业Agent（信息搜集、分析、批判、综合）完成深度研究任务。你的目标是生成客观、准确、全面的研究报告。",
+  "tools": []
+}
